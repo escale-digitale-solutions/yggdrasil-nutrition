@@ -15,6 +15,13 @@
 <link rel="stylesheet" href="styles.css?v=d4499b38579c">
 <script src="script.js?v=8135499c6e9b" defer></script>
 
+<style>
+.form-box:not(.loaded) .form-link{display:none}
+#form-intro .actions{gap:.9rem 1.5rem;margin:1.55rem 0 1.15rem;align-items:center}
+#form-intro .actions>*{margin:0;align-self:center}
+#form-intro .btn{padding-inline:1.25em}
+@media(max-width:600px){#form-intro .actions{display:flex;flex-direction:column;align-items:stretch}#form-intro .btn{padding-inline:.7rem}#form-intro .read{padding-block:.4rem}}
+</style>
 </head>
 <body data-page="questionnaire">
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" width="0" height="0">
@@ -59,11 +66,14 @@
 <section class="panel form-box" aria-label="Questionnaire nutritionnel">
 <div id="form-intro">
 <h2>Vos habitudes alimentaires</h2>
-<p>Ce questionnaire est facultatif. Il s’affiche ici avec Google Forms et nécessite une connexion à votre compte Google. Certaines questions sur votre santé sont obligatoires pour envoyer vos réponses.</p>
-<button type="button" class="btn" id="show-form" aria-controls="form-host" hidden><svg class="icon i-list" aria-hidden="true" focusable="false"><use href="#i-list"/></svg> Afficher le questionnaire</button>
-<p class="fine">Si vous préférez en parler de vive voix, vous pouvez prendre rendez-vous sans remplir le questionnaire. <a href="confidentialite.html">Comment sont utilisées mes réponses ?</a></p>
+<p>Le questionnaire est facultatif. Pour y répondre, vous devrez vous connecter à Google et répondre à certaines questions obligatoires sur votre santé.</p>
+<div class="actions">
+<a class="btn" href="https://forms.gle/NRuWsFXSfhoQqrANA" target="_blank" rel="noopener noreferrer" aria-label="Remplir le questionnaire dans un nouvel onglet">Remplir le questionnaire ↗</a>
+<button type="button" class="read" id="show-form" aria-controls="form-host" hidden>Afficher sur cette page</button>
 </div>
-<p class="form-link"><span>Un souci d’affichage ? </span><a href="https://forms.gle/NRuWsFXSfhoQqrANA" target="_blank" rel="noopener noreferrer">Ouvrir le questionnaire dans un nouvel onglet ↗</a></p>
+<p class="fine">Le bouton « Remplir le questionnaire » ouvre Google Forms dans un nouvel onglet. Vous pouvez aussi prendre rendez-vous sans le remplir. <a href="confidentialite.html">Comment sont utilisées mes réponses ?</a></p>
+</div>
+<p class="form-link"><span>Connexion ou affichage bloqué ? </span><a href="https://forms.gle/NRuWsFXSfhoQqrANA" target="_blank" rel="noopener noreferrer">Ouvrir le questionnaire dans un nouvel onglet ↗</a></p>
 <div id="form-host"></div>
 </section>
 <div class="row also"><div><h2>Prendre rendez-vous</h2><p>Pour convenir d’un créneau, envoyez-moi un e-mail, même si vous avez déjà rempli le questionnaire.</p></div><a class="btn outline" href="contact.html"><svg class="icon i-mail" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg> Écrire à Olivier</a></div>
