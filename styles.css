@@ -275,7 +275,7 @@ dialog p{margin:1rem 0 1.5rem;font-size:1rem}
  .split{gap:5%}.detailed .plan li{font-size:.955rem}.plan h2{font-size:1.33rem}
  .plan .btn{padding-inline:.6em}.foot-main{column-gap:2.5rem}
 }
-@media(max-width:1010px){
+@media(max-width:1080px){
  :root{--head:74px}
  .menu{display:inline-flex;margin-right:-10px}
  .bar{gap:1.5rem}.booking{margin-left:auto}
@@ -461,4 +461,12 @@ dialog p{margin:1rem 0 1.5rem;font-size:1rem}
  body{background:white;color:black}
  header,.header,footer,.skip,.quiet-link,.eyebrow,.withdrawal-actions{display:none!important}
  .legal{padding:0}.legal h1{font-size:26pt;margin:0}.legal h2{font-size:15pt}.legal section{padding-top:1rem}.legal p,.withdrawal{font-size:11pt}
+}
+
+@media(max-width:600px){
+ .form-box.loaded{margin-inline:calc((100% - 100vw) / 2);border:0;border-radius:0;padding:0 0 .4rem}
+ .loaded .form-link{padding:.8rem 1rem}
+ #form-host iframe{height:80dvh;border-radius:0}
+ .form-box .btn{width:100%;padding-inline:.75rem}
+ .contact.block,.prep.block{padding-top:2rem}
 }

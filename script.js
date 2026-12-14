@@ -7,7 +7,7 @@ const plans = {nutrition: [99, 79], equilibre: [139, 99]};
 
 // Preserve URLs people saved from the previous single page.
 function legacyLink() {
-  const destinations = {approche: 'coach', tarifs: 'formules', 'rendez-vous': 'contact'};
+  const destinations = {approche: 'coach', tarifs: 'formules', questionnaire: 'questionnaire', 'rendez-vous': 'contact'};
   const section = location.hash.slice(1);
   if (page === 'index' && Object.hasOwn(destinations, section))
     location.replace(destinations[section] + '.html');
@@ -26,7 +26,7 @@ menu.addEventListener('click', event => {
   openMenu(!expanded(menu));
   if (expanded(menu) && event.detail === 0) $('#navigation a').focus();
 });
-matchMedia('(max-width:1010px)').addEventListener('change', () => openMenu(false));
+matchMedia('(max-width:1080px)').addEventListener('change', () => openMenu(false));
 document.addEventListener('focusin', e => {
   if (!e.target.closest('.header')) openMenu(false);
 });
@@ -119,7 +119,7 @@ if (page === 'contact') {
       (type === 'decouverte' ? 'J’aimerais votre aide pour choisir une formule.' : 'La formule qui m’intéresse est « ' + label + ' ».') +
       (timing.value ? '\r\nJe suis disponible de préférence ' + timing.value.toLocaleLowerCase('fr-FR') + ' (heure de Paris).' : '') +
       '\r\nPourriez-vous me proposer un créneau ?\r\n\r\nMerci et à bientôt.';
-    const href = 'mailto:' + email + '?subject=' + encodeURIComponent('Yggdrasil · ' + subject) + '&body=' + encodeURIComponent(message);
+    const href = 'mailto:' + email + '?subject=' + encodeURIComponent('Demande de rendez-vous · ' + subject) + '&body=' + encodeURIComponent(message);
     $('#compose').href = href;
     $('#direct-email').href = href;
     $('#message-text').hidden = true;
